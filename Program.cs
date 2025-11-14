@@ -42,7 +42,6 @@ class Program
         if (hours >= 5 && hours < 12)
         {
             string greetMessage = dict[1];
-            foreach (char i in greetMessage)
             AnsiConsole.Write(new Markup($"[#96d3ff]{greetMessage}[/]").Justify(Justify.Center));
         }
 
