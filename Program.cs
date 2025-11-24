@@ -27,13 +27,14 @@ class Program
         Console.WriteLine();
 
         // Creates a dictionary for strings
-        Dictionary<int, string> dict = new Dictionary<int, string>();
-
-        // Values passing to dictionary
-        dict.Add(1, "Good morning to you " + userName + " ☕!");
-        dict.Add(2, "Hope you enjoy your afternoon " + userName + " 💻!");
-        dict.Add(3, "Good evening" + userName + "🍽️🏞️!");
-        dict.Add(4, "Have a good night " + userName + " 🛌💤!");
+        Dictionary<int, string> dict = new Dictionary<int, string>
+        {
+            // Values passing to dictionary
+            { 1, "Good morning to you " + userName + " ☕!" },
+            { 2, "Hope you enjoy your afternoon " + userName + " 💻!" },
+            { 3, "Good evening" + userName + "🍽️🏞️!" },
+            { 4, "Have a good night " + userName + " 🛌💤!" }
+        };
 
         // Variable for hours. This will be used in methods
         int hours = dateTimeNow.Hour;
